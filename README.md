@@ -2,7 +2,12 @@
 
 SteamTune은 PC에 설치된 Steam 사운드트랙을 Android 휴대폰에 저장하고 오프라인으로 듣는 앱입니다.
 
-공개 설치 파일은 준비되는 대로 [Releases](https://github.com/kdaon07/steamtune-releases/releases)에 게시합니다.
+## 다운로드
+
+- [Windows x64 설치 파일](https://github.com/kdaon07/steamtune-releases/releases/download/v0.1.0-preview/SteamTune-Setup-0.1.0-x64.exe)
+- [Android APK](https://github.com/kdaon07/steamtune-releases/releases/download/v0.1.0-preview/SteamTune-Android-0.1.0-preview.apk)
+
+현재 버전은 테스트 릴리스입니다. Windows 설치 파일은 코드 서명 전입니다. [릴리스 정보](https://github.com/kdaon07/steamtune-releases/releases/tag/v0.1.0-preview)
 
 ## 연결 방법
 
